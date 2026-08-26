@@ -1,0 +1,97 @@
+body {
+    background-color: #619da0;
+    margin: 20px;
+    font-family: "Times New Roman", serif;
+}
+
+
+/* LABEL */
+
+label {
+    display: block;
+
+    font-size: 28px;
+    font-weight: bold;
+
+    margin-bottom: 10px;
+}
+
+
+/* INPUT */
+
+input[type="text"] {
+    width: 595px;
+    height: 48px;
+
+    font-size: 22px;
+
+    border: 2px solid #555;
+    border-radius: 7px;
+
+    padding-left: 8px;
+
+    box-sizing: border-box;
+
+    margin-bottom: 15px;
+}
+
+
+/* BUTTON */
+
+input[type="button"] {
+    font-size: 24px;
+
+    color: red;
+    background-color: white;
+
+    border: 1px solid #ccc;
+
+    padding: 5px 12px;
+
+    margin-right: 25px;
+
+    cursor: pointer;
+}
+
+input[type="button"]:hover {
+    background-color: #eeeeee;
+}
+
+
+/* TABLE */
+
+table {
+    width: 100%;
+
+    margin-top: 60px;
+
+    border-collapse: collapse;
+
+    background-color: cyan;
+
+    font-size: 22px;
+
+    text-align: center;
+
+    border: 3px solid #555;
+}
+
+
+/* TABLE HEADER + DATA */
+
+th,
+td {
+    border: 3px solid white;
+
+    padding: 5px;
+}
+
+th {
+    font-weight: bold;
+
+    white-space: nowrap;
+}
+
+td {
+    white-space: nowrap;
+}
