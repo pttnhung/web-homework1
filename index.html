@@ -96,31 +96,21 @@
                     parseFloat(arr[i].qty) *
                     parseFloat(arr[i].price);
 
-                var discount = amount * 0.15;
+                var discount = amount * 0.10;
 
                 var total = amount - discount;
 
 
                 html += "<tr>";
-
                 html += "<td>" + n + "</td>";
-
                 html += "<td>" + arr[i].name + "</td>";
-
                 html += "<td>" + arr[i].id + "</td>";
-
                 html += "<td>" + arr[i].prdname + "</td>";
-
                 html += "<td>" + arr[i].qty + "</td>";
-
                 html += "<td>" + arr[i].price + "</td>";
-
                 html += "<td>" + discount + "</td>";
-
                 html += "<td>" + amount + "</td>";
-
                 html += "<td>" + total + "</td>";
-
                 html += "</tr>";
             }
 

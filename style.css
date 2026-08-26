@@ -1,11 +1,9 @@
 body {
     background-color: #619da0;
-    margin: 20px;
+    margin: 50px;
     font-family: "Times New Roman", serif;
 }
 
-
-/* LABEL */
 
 label {
     display: block;
@@ -17,8 +15,6 @@ label {
 }
 
 
-/* INPUT */
-
 input[type="text"] {
     width: 595px;
     height: 48px;
@@ -26,7 +22,7 @@ input[type="text"] {
     font-size: 22px;
 
     border: 2px solid #555;
-    border-radius: 7px;
+    border-radius: 10px;
 
     padding-left: 8px;
 
@@ -36,12 +32,10 @@ input[type="text"] {
 }
 
 
-/* BUTTON */
-
 input[type="button"] {
     font-size: 24px;
 
-    color: red;
+    color: rgb(211, 5, 5);
     background-color: white;
 
     border: 1px solid #ccc;
@@ -58,10 +52,8 @@ input[type="button"]:hover {
 }
 
 
-/* TABLE */
-
 table {
-    width: 100%;
+    width: 90%;
 
     margin-top: 60px;
 
@@ -75,9 +67,6 @@ table {
 
     border: 3px solid #555;
 }
-
-
-/* TABLE HEADER + DATA */
 
 th,
 td {
